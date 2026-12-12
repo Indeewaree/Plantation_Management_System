@@ -1,0 +1,17 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+
+# Never allow credentials, env files, backups, or private drafts in portfolio repo
+.env
+.env.*
+*.sql
+*.dump
+*.sha256
+*.key
+*.pem
+*backup*
+*secret*
